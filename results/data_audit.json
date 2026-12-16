@@ -1,0 +1,30 @@
+{
+  "shape": [
+    53940,
+    10
+  ],
+  "missing_cells": 0,
+  "exact_duplicate_rows": 146,
+  "zero_dimensions": {
+    "x": 8,
+    "y": 7,
+    "z": 20
+  },
+  "dimensions_above_20_mm": {
+    "x": 0,
+    "y": 2,
+    "z": 1
+  },
+  "class_counts": {
+    "Ideal": 21551,
+    "Premium": 13791,
+    "Very Good": 12082,
+    "Good": 4906,
+    "Fair": 1610
+  },
+  "price_range": [
+    326,
+    18823
+  ],
+  "rows_after_exact_dedup": 53794
+}

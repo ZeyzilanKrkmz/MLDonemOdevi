@@ -1,0 +1,13 @@
+Chosen by CV: ANN 32-16 neurons
+
+              precision    recall  f1-score   support
+
+        Fair       0.90      0.86      0.88       319
+        Good       0.74      0.65      0.69       978
+       Ideal       0.82      0.91      0.86      4298
+     Premium       0.85      0.75      0.80      2750
+   Very Good       0.62      0.62      0.62      2414
+
+    accuracy                           0.78     10759
+   macro avg       0.79      0.76      0.77     10759
+weighted avg       0.78      0.78      0.78     10759
